@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy List — Privacy Policy</title>
+<style>
+:root{--bg:#fafaf8;--tx:#1b1f24;--mut:#5a616b;--ac:#1f5fbf;--bd:#e3dfd6}
+@media (prefers-color-scheme:dark){:root{--bg:#101214;--tx:#e8e6e1;--mut:#9aa0a8;--ac:#6ea8ff;--bd:#2b2f34}}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:28px;margin:0 0 4px}
+h2{font-size:19px;margin:32px 0 8px;color:var(--ac)}
+p,li{margin:8px 0}
+.meta{color:var(--mut);font-size:14px}
+a{color:var(--ac)}
+table{border-collapse:collapse;width:100%}
+th,td{border:1px solid var(--bd);padding:8px;text-align:left;vertical-align:top}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy</h1>
+<p class="meta">App: Buy List (com.balu.buylist) · Last updated: 4 December 2026</p>
+<p>Buy List ("the app") is a shopping list app for Android made by Balu Apps ("we"). This policy explains what data the app handles, why, and how you can delete it.</p>
+<h2>Summary</h2>
+<ul><li>The whole app works without an account. Lists you don't share never leave your device.</li><li>An account (Google sign-in) is needed only to share a list with other people.</li><li>No ads, no analytics, no tracking. We don't sell or rent your data and don't share it with anyone except Google as the provider of the cloud service described below.</li></ul>
+<h2>What the app stores on your device</h2>
+<ul><li>Your shopping lists, items, prices, categories, "My List" products, product suggestions (names you entered before), reminders and settings.</li><li>This data is kept in the app's private storage on your device and is not uploaded, except for shared lists (below).</li></ul>
+<h2>Shared lists and accounts (optional)</h2>
+<p>To share a list you sign in with your Google account. The app then uses Google Firebase (Firebase Authentication and Cloud Firestore), operated by Google, to store:</p>
+<ul><li>your account: Firebase user id, your name and email address as provided by Google sign-in;</li><li>the shared lists you create or join: list name, items (name, quantity, unit, price, comment, category, bought/not bought, position), which member added or bought each item, and the members of the list (user ids and names);</li><li>invites you create: the invite code, the list name, your name and your email address, and when the invite expires (48 hours).</li></ul>
+<p>Who can see it:</p>
+<ul><li>Only members of a shared list (up to 10 people) can read or change the list. Members see each other's names and who added or bought each item.</li><li>An invite shows your name, email address and the list name to the person who opens the invite link or enters the code (they must be signed in), so they know who invites them.</li><li>Private lists are never uploaded, even when you are signed in.</li></ul>
+<p>Data is stored on Google servers and is processed by Google on our behalf; see Google's privacy policy at <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> and the Firebase privacy information at <a href="https://firebase.google.com/support/privacy">https://firebase.google.com/support/privacy</a>.</p>
+<h2>Invite links and the website</h2>
+<p>Invite links open `buylist-balu.web.app`, a static page hosted on Firebase Hosting. It opens the app or Google Play and has no cookies, analytics or ads. Like any web server, the hosting provider may process technical request data (such as IP address and browser type) to deliver the page and protect the service.</p>
+<p>If you install the app from an invite link, the app reads the Google Play install referrer once after installation only to find the invite code and show you the invite.</p>
+<h2>Buy List Pro (in-app purchases)</h2>
+<p>Buy List Pro is sold through Google Play. Google Play handles the payment and your payment details; we never see them. The app asks Google Play only whether your Google Play account owns Pro (a subscription or a one-time purchase) and stores that answer on your device so Pro also works offline. Nothing about your purchases is sent to us. Subscriptions are managed and cancelled in Google Play (Payments &amp; subscriptions). Purchase terms: <a href="https://flash226.github.io/app-policies/buylist-terms.html">https://flash226.github.io/app-policies/buylist-terms.html</a>.</p>
+<h2>Rating the app</h2>
+<p>The app may show Google Play's own rating window at a good moment (for example after someone joined your shared list). It is shown by Google Play; the app does not see your rating or review.</p>
+<h2>Home screen widgets</h2>
+<p>If you add a Buy List widget, it shows a list's name and items on your home screen. Anyone who can see your screen can see them. Widget settings (which list a widget shows) are stored on your device.</p>
+<h2>Voice input</h2>
+<p>Voice input uses the speech recognizer installed on your device (for example, Google). When you tap the microphone, the recognizer processes your speech under its own privacy policy; Buy List only receives the recognized text and does not record or store audio.</p>
+<h2>Permissions</h2>
+<table><tr><th>Permission</th><th>Why</th></tr><tr><td>Microphone</td><td>Only when you tap the microphone to add items by voice.</td></tr><tr><td>Notifications</td><td>To show a reminder you set for a list. Asked only when you create a reminder.</td></tr><tr><td>Run at startup</td><td>To restore your reminders after the phone restarts.</td></tr><tr><td>Internet, network state</td><td>Only for signing in and for shared lists.</td></tr><tr><td>Background work (wake lock, foreground service)</td><td>To sync shared lists and update widgets in the background (Android WorkManager).</td></tr><tr><td>Google Play install referrer</td><td>To open an invite after the app is installed from an invite link.</td></tr><tr><td>Google Play billing</td><td>To sell Buy List Pro through Google Play and check whether you own it.</td></tr></table>
+<p>The Google sign-in and Firebase libraries add some technical permissions (for example biometric prompt support and Google services configuration). The app does not use your fingerprint or face data.</p>
+<h2>Security</h2>
+<ul><li>All communication with Firebase is encrypted (HTTPS/TLS).</li><li>Access to shared lists is checked on the server by Firebase Security Rules: only signed-in members of a list can read or change it.</li><li>Data on your device is stored in the app's private storage, which other apps can't read.</li></ul>
+<h2>Backups</h2>
+<p>If Android backup is turned on, the system may include the app's local data in your device backup (managed by Google under your account).</p>
+<h2>Sharing as text</h2>
+<p>When you use "Share list", the app hands the text of the list to the app you choose. Nothing is shared otherwise.</p>
+<h2>How long data is kept</h2>
+<ul><li>Data on your device is kept until you delete it, clear the app's data or uninstall the app.</li><li>Shared lists are kept in the cloud while they are shared. Deleted items of a shared list are kept as small "deleted" markers so that all members' phones stay in sync.</li><li>Invites can't be used after 48 hours; they are deleted from the cloud when the list stops being shared or when you delete your account.</li><li>Your account is kept until you delete it.</li></ul>
+<h2>Deleting your data</h2>
+<ul><li><strong>Leave a list</strong> (member) or <strong>Stop sharing</strong> (owner) in the list's People screen removes the list from the cloud for you; when the owner stops sharing, the list and its invites are deleted from the cloud.</li><li><strong>Settings → Account → Delete account</strong> removes you from every shared list, deletes the shared lists you own and your invites from the cloud, and deletes your account. Items you added to other people's lists stay in those lists. Your lists stay on your device as private lists.</li><li>Uninstalling the app or clearing its data in system settings removes everything stored on the device.</li></ul>
+<p>You can also ask us by email (below) to access, correct or delete your data. We answer within 30 days.</p>
+<h2>Children</h2>
+<p>The app is not directed at children under 13, and we don't knowingly collect personal data from children. Shared lists require a Google account, which has its own age requirements.</p>
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version is published at this address with a new "Last updated" date. Significant changes are also mentioned in the app's release notes.</p>
+<h2>Contact</h2>
+<p>Balu Apps — <a href="mailto:baluapps.support@gmail.com">baluapps.support@gmail.com</a></p>
+</main>
+</body>
+</html>
